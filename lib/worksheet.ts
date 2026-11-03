@@ -155,7 +155,7 @@ export async function getDefinition(word: string, openAiKey: string): Promise<st
         Authorization: ['Bearer', openAiKey].join(' ')
       },
       body: JSON.stringify({
-        model: 'gpt-3.5-turbo',
+        model: 'gpt-5.6-terra',
         messages: [
           {
             role: 'system',

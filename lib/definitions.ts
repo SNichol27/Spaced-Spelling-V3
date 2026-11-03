@@ -8,7 +8,7 @@ export async function generateDefinition(word: string): Promise<string> {
   }
 
   const response = await openai.responses.create({
-    model: 'gpt-5-mini',
+    model: 'gpt-4.1-mini',
     input: `Provide one concise, student-friendly dictionary definition for the spelling word "${word}". Return only the definition sentence.`,
     max_output_tokens: 100
   });
@@ -36,7 +36,7 @@ export async function generateDistractors(word: string): Promise<string[]> {
   }
 
   const response = await openai.responses.create({
-    model: 'gpt-5-mini',
+    model: 'gpt-4.1-mini',
     input: `Generate exactly 3 plausible misspellings for the target word "${word}" suitable for elementary spelling practice. Return as a JSON array of strings and do not include the correct word.`,
     max_output_tokens: 150
   });

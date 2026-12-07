@@ -133,10 +133,7 @@ export async function GET(
     addText('Activity 2: Match Words to Definitions', 13, true);
     yPosition += 3;
 
-    addText('Words:', 11, true);
-    worksheet.matching.words.forEach((word: string, i: number) => {
-      addText(`${i + 1}. ${word}`, 10);
-    });
+
 
     yPosition += 5;
 

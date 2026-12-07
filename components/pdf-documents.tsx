@@ -46,10 +46,7 @@ export function WorksheetDocument({
 
         <Text style={styles.sectionHeading}>Activity 2: Match Words to Definitions</Text>
 
-        <Text style={[styles.sectionHeading, { fontSize: 11 }]}>Words</Text>
-        {matching.words.map((word, index) => (
-          <Text key={`word-${index}`} style={styles.wordEntry}>{`${index + 1}. ${word}`}</Text>
-        ))}
+       
 
         <Text style={[styles.sectionHeading, { fontSize: 11 }]}>Definitions</Text>
         {matching.definitions.map((entry) => (
